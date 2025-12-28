@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "173950254438",
+    "project_id": "currencyconverterapp-79e4e",
+    "storage_bucket": "currencyconverterapp-79e4e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173950254438:android:7f897850b212b054e95ca7",
+        "android_client_info": {
+          "package_name": "com.example.currencyconverterapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCYU6eBOw-U3Iru11hA6tr1BPFC0ypeUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
